@@ -13,7 +13,7 @@ function Dashboard() {
       </nav>
 
       <main className="content">
-        <h2>Welcome back, Emily </h2>
+        <h2>Welcome back, Emilia </h2>
         <p>Here's a quick look at your account.</p>
 
         <div className="cards">
